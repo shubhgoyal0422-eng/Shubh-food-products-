@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHUBH FOOD PRODUCTS — Order</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff8f2;
+  --card:#ffffff;
+  --accent:#ff6b00;
+  --muted:#555555;
+}
+*{box-sizing:border-box;}
+body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:#111;}
+header{background:linear-gradient(90deg,var(--accent),#ff914d);color:#fff;padding:24px;text-align:center;font-size:1.6rem;font-weight:700;}
+nav{display:flex;justify-content:center;gap:18px;margin-top:8px;}
+nav a{color:#fff;text-decoration:none;font-weight:600;}
+section{padding:18px;}
+.hero{text-align:center;margin-bottom:18px;}
+.hero p{color:var(--muted);}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px;}
+.card{background:var(--card);border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.08);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s;}
+.card:hover{transform:translateY(-4px);}
+.card img{width:100%;height:140px;object-fit:cover;}
+.body{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1;}
+.body h3{margin:0;font-size:17px;color:#222;}
+.body p{margin:0;color:var(--muted);font-size:14px;}
+.controls{display:flex;gap:8px;align-items:center;margin-top:auto;}
+.qty{width:72px;padding:6px;border-radius:8px;border:1px solid #eee;font-size:14px;}
+.add-label{font-size:13px;color:var(--muted);}
+.summary{margin-top:18px;background:#fff;border-radius:10px;padding:12px;box-shadow:0 6px 18px rgba(0,0,0,0.04);}
+.row{display:flex;justify-content:space-between;align-items:center;margin:6px 0;}
+.place-btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;border:0;font-weight:700;text-decoration:none;cursor:pointer;}
+.whatsapp{background:#25D366;color:#fff;padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:600;margin-left:8px;display:inline-block;}
+footer{text-align:center;padding:16px;background:#ff7b00;color:#fff;margin-top:20px;}
+input[type="text"], input[type="tel"]{width:100%;padding:8px;border-radius:8px;border:1px solid #eee;margin-top:6px;}
+</style>
+</head>
+<body>
+
+<header>
+  SHUBH FOOD PRODUCTS
+  <nav>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Hamari factory se seedha aapke ghar tak</h2>
+  <p>Har product ke liye quantity select karein. Press <strong>Place Order</strong> — ek hi email me poora order aapko mil jaayega.</p>
+  <a class="whatsapp" href="https://wa.me/919927719397" target="_blank">WhatsApp karein</a>
+</section>
+
+<section id="products">
+  <h2>Products</h2>
+  <p style="color:var(--muted);">1 peti = specific units. Leave 0 if not ordering.</p>
+
+  <div class="products" id="productGrid">
+    <!-- Product List -->
+    <article class="card" data-name="Ladoo Besan" data-units="15" data-price="77">
+      <img src="https://via.placeholder.com/400x300?text=Ladoo+Besan" alt="Ladoo Besan">
+      <div class="body">
+        <h3>Ladoo Besan</h3>
+        <p>Price per jaar: ₹77 | Units per peti: 15</p>
+        <div class="controls">
+          <label class="add-label">Qty (peti):</label>
+          <input class="qty" type="number" min="0" value="0" />
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-name="Chota Peda" data-units="15" data-price="43">
+      <img src="https://via.placeholder.com/400x300?text=Chota+Peda" alt="Chota Peda">
+      <div class="body">
+        <h3>Chota Peda</h3>
+        <p>Price per jaar: ₹43 | Units per peti: 15</p>
+        <div class="controls">
+          <label class="add-label">Qty (peti):</label>
+          <input class="qty" type="number" min="0" value="0" />
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-name="Bada Peda" data-units="9" data-price="88">
+      <img src="https://via.placeholder.com/400x300?text=Bada+Peda" alt="Bada Peda">
+      <div class="body">
+        <h3>Bada Peda</h3>
+        <p>Price per jaar: ₹88 | Units per peti: 9</p>
+        <div class="controls">
+          <label class="add-label">Qty (peti):</label>
+          <input class="qty" type="number" min="0" value="0" />
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-name="Barfi" data-units="15" data-price="59">
+      <img src="https://via.placeholder.com/400x300?text=Barfi" alt="Barfi">
+      <div class="body">
+        <h3>Barfi</h3>
+        <p>Price per jaar: ₹59 | Units per peti: 15</p>
+        <div class="controls">
+          <label class="add-label">Qty (peti):</label>
+          <input class="qty" type="number" min="0" value="0" />
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-name="Stool Peda" data-units="12" data-price="205">
+      <img src="https://via.placeholder.com/400x300?text=Stool+Peda" alt="Stool Peda">
+      <div class="body">
+        <h3>Stool Peda</h3>
+        <p>Price per jaar: ₹205 | Units per peti: 12</p>
+        <div class="controls">
+          <label class="add-label">Qty (peti):</label>
+          <input class="qty" type="number" min="0" value="0" />
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-name="Cheena" data-units="15" data-price="55">
+      <img src="https://via.placeholder.com/400x300?text=Cheena" alt="Cheena">
+      <div class="body">
+        <h3>Cheena</h3>
+        <p>Price per jaar: ₹55 | Units per peti: 15</p>
+        <div class="controls">
+          <label class="add-label">Qty (peti):</label>
+          <input class="qty" type="number" min="0" value="0" />
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-name="Rangin Barfi" data-units="15" data-price="45">
+      <img src="https://via.placeholder.com/400x300?text=Rangin+Barfi" alt="Rangin Barfi">
+      <div class="body">
+        <h3>Rangin Barfi</h3>
+        <p>Price per jaar: ₹45 | Units per peti: 15</p>
+        <div class="controls">
+          <label class="add-label">Qty (peti):</label>
+          <input class="qty" type="number" min="0" value="0" />
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="summary" id="orderSummary">
+    <h3>Order Summary</h3>
+    <div id="summaryLines" style="color:var(--muted)">No items selected.</div>
+
+    <div class="row" style="margin-top:10px">
+      <div style="flex:1;margin-right:10px">
+        <label>Your name</label>
+        <input type="text" id="custName" placeholder="Customer name (optional)">
+      </div>
+      <div style="width:180px">
+        <label>Phone</label>
+        <input type="tel" id="custPhone" placeholder="Phone number">
+      </div>
+    </div>
+
+    <div style="margin-top:10px;display:flex;gap:8px;align-items:center">
+      <button class="place-btn" id="placeOrder">Place Order (one email)</button>
+      <a class="whatsapp" id="whatsappQuick" href="https://wa.me/919927719397" target="_blank">Order on WhatsApp</a>
+    </div>
+
+    <div style="margin-top:10px;color:var(--muted);font-size:13px">
+      Clicking <strong>Place Order</strong> opens email with full order to <strong>shubhgoyal0422@gmail.com</strong>.
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About SHUBH FOOD PRODUCTS</h2>
+  <p style="color:var(--muted)">Family-run factory focused on quality & hygiene. Bulk orders & private labeling available.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Phone / WhatsApp: <a href="https://wa.me/919927719397">+91 9927719397</a></p>
+  <p>Email: <a href="mailto:shubhgoyal0422@gmail.com">shubhgoyal0422@gmail.com</a></p>
+  <p>Address: Hasanpur, Amroha</p>
+</section>
+
+<footer>
+  &copy; 2025 SHUBH FOOD PRODUCTS — All rights reserved.
+</footer>
+
+<script>
+const productCards = document.querySelectorAll('#productGrid .card');
+const summaryLines = document.getElementById('summaryLines');
+const placeOrderBtn = document.getElementById('placeOrder');
+const custName = document.getElementById('custName');
+const custPhone = document.getElementById('custPhone');
+
+function updateSummary(){
+  const lines = [];
+  let total = 0;
+  productCards.forEach(card=>{
+    const name = card.dataset.name;
+    const units = Number(card.dataset.units || 0);
+    const pricePerYear = Number(card.dataset.price || 0);
+    const qtyInput = card.querySelector('.qty');
+    const qty = Number(qtyInput.value || 0);
+    if(qty > 0){
+      const lineTotal = qty * units * pricePerYear;
+      lines.push(`${name} — ${qty} peti × ${units} units × ₹${pricePerYear} = ₹${lineTotal}`);
+      total += lineTotal;
+    }
+  });
+  if(lines.length === 0){
+    summaryLines.textContent = 'No items selected.';
+  } else {
+    summaryLines.innerHTML = lines.map(l => `<div>${l}</div>`).join('') + `<hr style="margin:8px 0"><div><strong>Total: ₹${total}</strong></div>`;
+  }
+}
+
+productCards.forEach(card=>{
+  const qty = card.querySelector('.qty');
+  qty.addEventListener('input', updateSummary);
+});
+
+updateSummary();
+
+placeOrderBtn.addEventListener('click', function(){
+  const lines = [];
+  let total = 0;
+  productCards.forEach(card=>{
+    const name = card.dataset.name;
+    const units = Number(card.dataset.units || 0);
+    const pricePerYear = Number(card.dataset.price || 0);
+    const qtyInput = card.querySelector('.qty');
+    const qty = Number(qtyInput.value || 0);
+    if(qty > 0){
+      const lineTotal = qty * units * pricePerYear;
+      lines.push(`${name}: ${qty} peti × ${units} units × ₹${pricePerYear} = ₹${lineTotal}`);
+      total += lineTotal;
+    }
+  });
+  if(lines.length === 0){
+    alert('Kripya kam se kam ek item select karein.');
+    return;
+  }
+  const nameVal = custName.value.trim();
+  const phoneVal = custPhone.value.trim();
+  const to = 'shubhgoyal0422@gmail.com';
+  const subject = encodeURIComponent('Order from website — SHUBH FOOD PRODUCTS');
+  let body = '';
+  if(nameVal) body += `Customer name: ${nameVal}\n`;
+  if(phoneVal) body += `Phone: ${phoneVal}\n`;
+  body += '\nOrder details:\n' + lines.join('\n') + `\n\nTotal: ₹${total}\n\nDelivery Address:\n[Please enter delivery address here]\n\nAny other instructions:\n`;
+  const mailto = `mailto:${to}?subject=${subject}&body=${encodeURIComponent(body)}`;
+  window.location.href = mailto;
+});
+</script>
+
+</body>
+</html>
